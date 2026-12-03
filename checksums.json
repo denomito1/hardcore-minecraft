@@ -17,7 +17,7 @@
   "CustomSkinLoader_ForgeV2-14.28.jar": "2edbc47d4cb378d4cab9a7968b578e9f9dd4aad1dcb7400a9b7af29eda89bd3f",
   "Data_Anchor-forge-1.20.1-1.0.0.20.jar": "fcbfd48ac170e044099492fb075a57039d806258559c1fb871925d40d1c6e396",
   "Data_Anchor-forge-1.20.1-1.0.0.24.jar": "0f9b60913d7f06c907d8d3cf1de433285c79eb195aaf90d63d145e0fb4387bcd",
-  "Dungeon Crawl-1.20.1-2.3.15.jar": "71e1b8ceaf20c3102ae42ef2761ca47f30fe4cbd20ecbb687df2ce75d1785514",
+  "DungeonCrawl-1.20.1-2.3.15.jar": "71e1b8ceaf20c3102ae42ef2761ca47f30fe4cbd20ecbb687df2ce75d1785514",
   "Enhanced-Celestials-2-Core-Forge-1.20.1-1.0.3.4.jar": "6c039a553a5b91d3e3e862fa455b58ba405bae5a396dfd70c985ce787d8ea57a",
   "Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.7.jar": "f9adb3caf4d866613f41e36b548565c2eab4aeaaba19cea5fcd241e68e56ad8d",
   "EuphoriaPatcher-1.9.3-r5.8.1-forge.jar": "be83a4041226e1c212131d871a7e143e7889a302b41d5580a8888621e4e17b0b",
@@ -114,7 +114,7 @@
   "timecontrol-1.20.1-1.6.0.jar": "69032c827e097351af23ddfba2577bd8ab9ab90a288bc5e6a992ccb9d9c563c1",
   "vminus-3.3.2.jar": "9028afdfcc0de38167e484db87c0a899dc97a70ae7f81b5ec9d2b5fd86519c5a",
   "voicechat-forge-1.20.1-2.6.18.jar": "536c513a49fbbd64a5de45fa76ba4d6880266353170ab274f1c741bf215b1ddf",
-  "wandering_trader_plus-1.1 1-20-1.jar": "8ad39c53e84f49fdae1e3f82b074631db74d7adedf68831c3c783b30df135bf1",
+  "wandering_trader_plus-1.1-1-20-1.jar": "8ad39c53e84f49fdae1e3f82b074631db74d7adedf68831c3c783b30df135bf1",
   "zombieawareness-1.20.1-1.13.1.jar": "4f5104f7d29e1d065364d2483885f3751da2bef09a734cead2fce81c82c46586",
   "zombies_reworked-1.20.1-1.1.6.jar": "f6eb68b891ac1e6cd486af84998a45b69a5564774d4d1b04f7f7e2a7c87ca379"
 }
