@@ -1,7 +1,6 @@
 {
   "AmbientSounds_FORGE_v6.3.8_mc1.20.1.jar": "41688a2ba90e5b07beb0e1844cfd0b21a4294b1073de144ae0a7f519b336a18b",
   "AttributeFix-Forge-1.20.1-21.0.5.jar": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11",
-  "BetterCopper 1.20.1-1.3.jar": "5fc41cc96d2bde88e088d26e15a4537bf48f6bfce493516736ff84b01f2ab6bd",
   "BetterThirdPerson-Forge-1.20-1.9.0.jar": "e8b575996cc5ff40e010161cca8923b8367ce210999da7f00487d4ce0de63755",
   "BetterTotemOfUndying-Forge-1.20.4-2.1.1.jar": "c699e139342878e86833855e601a64b0240d4043bc88b769ffa535c3409f5dd5",
   "BiomesOPlenty-forge-1.20.1-19.0.0.96.jar": "84bbfe8fa25a453dae3a8e6c46e8e129f48f7d9df58e33bb7f3d28b90f591b3f",
@@ -55,8 +54,9 @@
   "bettercampfires-2.4.9-1.20.1-fabric.jar": "4adb4cbea4ab86ea78767656a8a15311edfe2277f14030e76c069e2a0a6d9e2d",
   "bettercombat-forge-1.9.0+1.20.1.jar": "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1",
   "bettercombatplus-Forge-1.20.1-0.1.0.jar": "88acf179bfdfd63253a34efe30a044dd6e81078406956d17bf4b4b33cbb27058",
+  "bettercopper1.20.1-1.3.jar": "5fc41cc96d2bde88e088d26e15a4537bf48f6bfce493516736ff84b01f2ab6bd",
   "blueprint-1.20.1-7.1.4.jar": "41152bfac14637edbf3dd868e92c19a48c6c0a25513a2ecdada2366593c883c0",
-  "born_in_chaos_[Forge]1.20.1_1.7.5.jar": "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d",
+  "born_in_chaos_Forge1.20.1_1.7.5.jar": "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d",
   "caravans-forge-1.20.1-3.0.0.jar": "533b7ce39fca6bb85498bbbf7adcff9401ebc0980c4c531ea4515ae48920c040",
   "chefs-delight-1.0.5-forge-1.20.1.jar": "18742969bb3efdc2ed67bb8b5915453a38c9b7a477abce38afa915729a76723f",
   "citadel-2.6.3-1.20.1.jar": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
